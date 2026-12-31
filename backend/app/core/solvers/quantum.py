@@ -172,7 +172,7 @@ class IdealOptimiser:
         self.history: list[float] = []
         self._cache: dict = {}
 
-        def expectation(self, reps: int, theta: np.ndarray) -> float:
+    def expectation(self, reps: int, theta: np.ndarray) -> float:
         qc, params = self._circuit(reps)
         sv = Statevector(qc.assign_parameters(dict(zip(params, theta))))
         return float(sv.probabilities() @ self.energies)

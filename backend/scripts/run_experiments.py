@@ -31,13 +31,13 @@ def main():
     
     if a.list:
         for e in store.list_experiments():
-            print(f"
+            print(f"#{e['id']:<4} {e['kind']:<8} {e['status']}")
         return
     
     if a.export is not None:
         exp = store.get_experiment(a.export)
         if exp is None:
-            ap.error(f"no experiment 
+            ap.error(f"no experiment #{a.export}")
         for k, p in export_experiment(store, a.export, out_dir(a.export, exp["kind"])).items():
             print(f"{k:<8} {p}")
         return

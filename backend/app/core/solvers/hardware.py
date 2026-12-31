@@ -19,6 +19,7 @@ from app.core.solvers.quantum import (
 
 
 class HardwareUnavailable(RuntimeError):
+    pass
 
 
 def service():
