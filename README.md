@@ -94,8 +94,8 @@ On Windows, tick "Add Python to PATH" when installing Python. NumPy and SciPy in
 ### 2. Get the code
 
 ```bash
-git clone <repository url>
-cd Q-Flow
+git clone https://github.com/muhammadbinmajid/Q-flow.git
+cd Q-flow
 ```
 
 The project has two parts, each with its own folder and its own terminal:
@@ -625,4 +625,3 @@ Hardware quality falls steadily with size, mainly because two qubit gates grow o
 ### Still open
 
 * Repeat each hardware size to report averages, and compare QAOA depth 1 with depth 2 on hardware.
-* Record the demonstration video.
