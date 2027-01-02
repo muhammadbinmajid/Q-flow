@@ -1,5 +1,7 @@
 # Q-Flow: Benchmarking Quantum Optimisation for Crowd Flow Planning
 
+> **About this repository:** This is a recently uploaded version of a project I developed earlier. The main experiments were run in October 2026. The commit history here may not show every stage of the work.
+
 Q-Flow is an experimental platform that asks a practical question:
 
 > **To what extent can current quantum optimisation techniques provide useful solutions to simplified crowd flow planning problems when compared with classical optimisation methods?**
